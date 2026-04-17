@@ -1,0 +1,48 @@
+{
+  "vegetarian": {
+    "weight_loss": {
+      "breakfast": ["Oats with fruits", "Sprouts salad", "Poha with vegetables"],
+      "lunch": ["Brown rice, dal, and salad", "Chapati with vegetable curry", "Quinoa with mixed vegetables"],
+      "snacks": ["Green tea and nuts", "Fruit bowl", "Roasted chana"],
+      "dinner": ["Chapati with paneer curry", "Vegetable soup and toast", "Lentil khichdi"],
+      "avoid": ["Fried snacks", "Sugar-rich desserts", "Soft drinks"]
+    },
+    "weight_gain": {
+      "breakfast": ["Milk with banana and peanut butter", "Paneer sandwich", "Upma with nuts"],
+      "lunch": ["Rice, dal, paneer, and curd", "Chapati with chole", "Veg pulao with sprouts"],
+      "snacks": ["Dry fruits", "Peanut chikki", "Milkshake"],
+      "dinner": ["Paneer tikka with chapati", "Veg biryani with curd", "Dal and rice with ghee"],
+      "avoid": ["Skipping meals", "Very low-calorie food", "Excess junk food"]
+    },
+    "maintenance": {
+      "breakfast": ["Idli with sambar", "Oats with milk", "Veg sandwich"],
+      "lunch": ["Rice, dal, and vegetables", "Chapati with curry", "Curd rice with salad"],
+      "snacks": ["Fruits", "Buttermilk", "Nuts"],
+      "dinner": ["Chapati with mixed veg", "Soup with toast", "Khichdi with curd"],
+      "avoid": ["Deep-fried food", "Sugary drinks", "Overeating"]
+    }
+  },
+  "non_vegetarian": {
+    "weight_loss": {
+      "breakfast": ["Boiled eggs with toast", "Omelette with vegetables", "Greek yogurt and fruits"],
+      "lunch": ["Grilled chicken with salad", "Fish curry with brown rice", "Chicken soup with vegetables"],
+      "snacks": ["Boiled eggs", "Buttermilk", "Nuts"],
+      "dinner": ["Grilled fish with vegetables", "Chicken salad", "Egg curry with chapati"],
+      "avoid": ["Fried chicken", "Cream-based gravies", "Sugary drinks"]
+    },
+    "weight_gain": {
+      "breakfast": ["Egg sandwich with milk", "Omelette and bread", "Chicken sausage sandwich"],
+      "lunch": ["Chicken biryani", "Fish with rice and curry", "Egg fried rice"],
+      "snacks": ["Protein shake", "Peanut butter toast", "Boiled eggs"],
+      "dinner": ["Chicken curry with chapati", "Fish fry with rice", "Egg curry with rice"],
+      "avoid": ["Meal skipping", "Very low-protein meals", "Too much junk food"]
+    },
+    "maintenance": {
+      "breakfast": ["Eggs and toast", "Milk and oats", "Chicken sandwich"],
+      "lunch": ["Chicken with rice", "Fish curry with salad", "Egg curry with chapati"],
+      "snacks": ["Fruits", "Yogurt", "Nuts"],
+      "dinner": ["Grilled chicken with vegetables", "Egg fried rice", "Fish with soup"],
+      "avoid": ["Deep-fried foods", "Sugary beverages", "Late-night heavy meals"]
+    }
+  }
+}
